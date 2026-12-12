@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="color-scheme" content="dark" />
+  <title>zine HYSTERIA</title>
+  <meta name="description" content="zine HYSTERIA — независимый зин о женском теле, боли и памяти." />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+
+  <link rel="preload" href="fonts/Entropia-Light-Italic.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="pages-web/01.webp" as="image" />
+  <link rel="preload" href="pages-web/02.webp" as="image" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="site">
+    <header class="site-header">
+      <h1 class="logo">
+        <span class="logo__zine">zine</span>
+        <span class="logo__name">HYSTERIA</span>
+      </h1>
+
+      <nav class="mode-switch" aria-label="Режим просмотра">
+        <button class="mode-btn is-active" type="button" data-mode="spread" aria-pressed="true">Разворот</button>
+        <span class="mode-divider" aria-hidden="true"></span>
+        <button class="mode-btn" type="button" data-mode="single" aria-pressed="false">Одностраничный формат</button>
+      </nav>
+    </header>
+
+    <main class="stage" id="stage">
+      <button class="stage-arrow stage-arrow--prev" type="button" aria-label="Предыдущая страница" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M15 5 8 12l7 7" />
+        </svg>
+      </button>
+
+      <button class="stage-arrow stage-arrow--next" type="button" aria-label="Следующая страница">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 5 7 7-7 7" />
+        </svg>
+      </button>
+
+      <noscript>
+        <p class="fallback">Для просмотра зина включите JavaScript.</p>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <span class="credit">© zine HYSTERIA</span>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

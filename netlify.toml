@@ -1,0 +1,23 @@
+[build]
+  command = "rm -rf dist && mkdir -p dist/fonts && cp -R index.html favicon.svg css js pages-web dist/ && cp fonts/Entropia-Light-Italic.otf dist/fonts/"
+  publish = "dist"
+
+[[headers]]
+  for = "/pages-web/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
